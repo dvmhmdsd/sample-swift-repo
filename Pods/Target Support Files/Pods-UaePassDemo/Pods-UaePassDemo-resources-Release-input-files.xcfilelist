@@ -1,0 +1,29 @@
+${PODS_ROOT}/Target Support Files/Pods-UaePassDemo/Pods-UaePassDemo-resources.sh
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Extensions/UIApplication+Extension.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Extensions/UIResponder+Extension.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Extensions/URL+Extension.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Helpers/AuthenticationChallengeHandler.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Helpers/HandleURLScheme.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Helpers/ReadJSONHelper.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Helpers/UserInterfaceInfo.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Models/SigningModels/Appearance.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Models/SigningModels/SignatureDetails.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Models/SigningModels/SignatureField.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Models/SigningModels/SignatureLocation.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Models/SigningModels/SignaturePage.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Models/SigningModels/SignatureRectangle.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Models/SigningModels/UAEPAssSigningParameters.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Models/UAEPassSigningRequest.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Models/UAEPassToken.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Models/UAEPassUserProfile.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Models/UploadSignDocumentResponse.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Network Requests/UAEPASSNetworkRequests.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Protocols/ConfigrationInstanceProtocol.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/Router/UAEPASSRouter.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/ServiceErrorType.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/SPConfig.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/UAEPassConfig.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/UAEPassConfigProtocol.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/UAEPassConfiguration.swift
+${PODS_ROOT}/../LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift
+${BUILT_PRODUCTS_DIR}/UAEPassClient/UAEPassClient.framework/UAEPassWebViewController.nib

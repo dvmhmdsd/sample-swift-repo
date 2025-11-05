@@ -1,0 +1,1149 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02621C4B82398D0657F474E21493A3A2 /* HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4388F96485F322CF010F9CA6AF089C46 /* HTTPMethod.swift */; };
+		02DB462B121245593CE653B9B377F970 /* Protected.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51D45A2AF061C99B2355F19EC47243D9 /* Protected.swift */; };
+		03BF65A1C41FB6386BF635BDDAA32A05 /* UAEPassConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = B683A1E2B0EA649CD9D5E42FBE4BACE9 /* UAEPassConfiguration.swift */; };
+		04AD08BAA6A08F0C092C45EBE7C09F54 /* UIResponder+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DCD6F017DF3B1DF783B98B97A392293 /* UIResponder+Extension.swift */; };
+		072BA195C214D92104DFDBB3476D3030 /* SignatureRectangle.swift in Sources */ = {isa = PBXBuildFile; fileRef = E89F4CB5DD28D64EA893600C81453AA0 /* SignatureRectangle.swift */; };
+		0B399DCF32F8FE4F09B03B6E7B65E0D1 /* Alamofire-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 845043F6DD76EF451A61A8C4EEB3BF6C /* Alamofire-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		13E62623092B680C6A5C349D48B8A4FD /* CachedResponseHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA4D233027C8491F55B2473FCDA12389 /* CachedResponseHandler.swift */; };
+		149D3D950AEE1E48F02EE3B763A1AA69 /* UAEPassClient-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 049DF6908777173B360511994478066B /* UAEPassClient-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		15D22779278D95C97063DD2E3872060E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FD0CE05D5D076B1B5190EE5DF97FD54E /* Foundation.framework */; };
+		1773084DECF68CADD45567FBEC56036D /* Alamofire-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DFC11D87B8E53578044EA373E7DE6642 /* Alamofire-dummy.m */; };
+		1D17B83410DC98911D539F2BD5254C05 /* RequestTaskMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4B8687B00F57762F34D3282826817C5 /* RequestTaskMap.swift */; };
+		225B38002D4E78F0384B8666319E7CEE /* UAEPassClient-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = A67EE4615E63B6D8DBEB4FF9F16D48BE /* UAEPassClient-dummy.m */; };
+		2550F0D474DE846FEC5C76CBE85F927E /* OperationQueue+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 876F4F5D5DA538F51C4D4F27C9F64377 /* OperationQueue+Alamofire.swift */; };
+		2A22E2AF3F4274EFAF79CD58E4C1E631 /* UploadSignDocumentResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 853E90458FAA692288616338DC46AFF7 /* UploadSignDocumentResponse.swift */; };
+		30A331CD9286145E92DB11D671664C63 /* MultipartUpload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51BB5063650D66E661FD979273F90078 /* MultipartUpload.swift */; };
+		33F86FAB918B148A63A1575667F9B570 /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D3D57353834825F7B52B816066B7789 /* CFNetwork.framework */; };
+		3D8967896A18A0E86FAFEDF68240C0C8 /* URL+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5DB077680B8816C2D0071AFE735F941 /* URL+Extension.swift */; };
+		3F737F304515A3B45F99ED8163872549 /* Pods-UaePassDemo-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = EFFA96E7D5F00AD68653A931C536FA67 /* Pods-UaePassDemo-dummy.m */; };
+		4634BA717BFCE522E5B42304C6A78B5D /* ParameterEncoding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 998E57E5CB536D68D4A97BC1B56E62B8 /* ParameterEncoding.swift */; };
+		471611F482CDC15BF464E3BA9CB83968 /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29EBC286A9BAE2611EFC71F7C9FB60B8 /* Notifications.swift */; };
+		50519D8928D54D564CDB87CC33210831 /* ReadJSONHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19E206A742252F07233450833E251ECD /* ReadJSONHelper.swift */; };
+		512FAFBD71830F126224C033B6C45F4E /* RetryPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C44EFF4AE1CC95C361F6A007EDBD6E7 /* RetryPolicy.swift */; };
+		52BE6F747C26DF2A24532458E55DC10F /* HTTPHeaders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333DAB6EC98A071AAD9A29C41818F346 /* HTTPHeaders.swift */; };
+		5E594FA3290D3D70F500572D0AC100DB /* URLConvertible+URLRequestConvertible.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCC350EEADBAF761D20138C94C4A0086 /* URLConvertible+URLRequestConvertible.swift */; };
+		650792C5DA371B7EC684750FEF18E400 /* ConfigrationInstanceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C070BB2EC332471C301470B2E077C1B /* ConfigrationInstanceProtocol.swift */; };
+		65499920DDD31A645ECD8F0948734C45 /* ServiceErrorType.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3D4DD6B94D1D7A14AD7947F2280F58 /* ServiceErrorType.swift */; };
+		661A4A6C27D2E15BE9EBEFC4E8CDB9BF /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FD0CE05D5D076B1B5190EE5DF97FD54E /* Foundation.framework */; };
+		688337B18659C4BF722F87AFC4FEEF81 /* SessionDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF72312136F76CCB5AC50BCDD37ED4A2 /* SessionDelegate.swift */; };
+		6D07AC9C9C907CC9D78641B75859578B /* SignatureLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26CD20115A6D6FFC1FD3DA2B523D76E0 /* SignatureLocation.swift */; };
+		703209FB03AB9077FEC479653BB73181 /* UAEPassToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = 997380E035C552D9363F1B81D715F78E /* UAEPassToken.swift */; };
+		8B9CDBE3FFD712120CD66DD8B06C44E4 /* ParameterEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D26220434118FCFC30E4850800AC3068 /* ParameterEncoder.swift */; };
+		8F9E1EEF2FE52E3231A769722D5C4148 /* ServerTrustEvaluation.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA24B13480173106997D3F6538CDE3CD /* ServerTrustEvaluation.swift */; };
+		941822CDF68EB8F4D49F150457A82616 /* ResponseSerialization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7197951AB8559109A9F40B71A85C843E /* ResponseSerialization.swift */; };
+		94D1CCE92D4C5CE69F4A7CE4089E9B2A /* UserInterfaceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDDB3C02C9BA637342AB8B11067EA794 /* UserInterfaceInfo.swift */; };
+		95B1AE24B88E7D5CE6FC6104DD6CCA2D /* UAEPASSNetworkRequests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14C0ADE867642988F572E5B0C9FE6D51 /* UAEPASSNetworkRequests.swift */; };
+		97584BC08D2B494417BDEE268CFF38C9 /* Combine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0EBFC4256A48F45E26B860D38479E52 /* Combine.swift */; };
+		9C0BE8FA0030B2BC1DF7C159FA059389 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FD0CE05D5D076B1B5190EE5DF97FD54E /* Foundation.framework */; };
+		9CA87E04F9EDF212105E754C52E1336A /* UAEPAssSigningParameters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2436BDEA648946F892A5B10E3A4BC177 /* UAEPAssSigningParameters.swift */; };
+		9CFDA7C92E0EEA31F709663B0E727ABA /* EventMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EC45C560942C5BCAB401419728808D3 /* EventMonitor.swift */; };
+		9E74BD208E7BDB9F26A8DD61F7AF78E8 /* SPConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 597443999A6AD973E09BE89C297F8936 /* SPConfig.swift */; };
+		9F79ADCA9CE67B01B4B0D97EDA75FFF0 /* SignatureDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818D5C3F487BE10F70B71F2F118176BB /* SignatureDetails.swift */; };
+		A05C596B91462543BDC7F080C5EC11DC /* SignaturePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A84387998048FF22903875A3CB8272FD /* SignaturePage.swift */; };
+		A3153333FC136836B0028E6AB2A56BEE /* AlamofireExtended.swift in Sources */ = {isa = PBXBuildFile; fileRef = F43DFB0A067881554C0CF2E83093E1D6 /* AlamofireExtended.swift */; };
+		A346C90B8C6DCAF2FE0E84D6F098BCA3 /* SignatureField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2501EEAD976057667428DD4837A7BCC3 /* SignatureField.swift */; };
+		A4F1202CE5BBE79F3BBCAE3D2B16BC03 /* Result+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 673CB7AF23C7E1475678C8CCC286CF41 /* Result+Alamofire.swift */; };
+		A664924D6CCE2922A3F81EC932F4D476 /* AFError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 349B2325F6647FEE3C9209201FF5D4C2 /* AFError.swift */; };
+		A99C9E67267A36EF1FA0DEE4B2DE376B /* UAEPassWebViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 133CC34B3E5D366CD3E1ACEF3D7B919B /* UAEPassWebViewController.xib */; };
+		AF70BD5D5E040ADAF9A5B6896297AAF8 /* UAEPassConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7B2A463FD1F341AB58CAF2528838FCE /* UAEPassConfig.swift */; };
+		B6473B8E8353317F75D6800D4F7054CB /* NetworkReachabilityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 401A0C3C3516540407583753D10DEB2B /* NetworkReachabilityManager.swift */; };
+		B89D1C69742F61878115334A1D2DFFE7 /* URLRequest+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 062C7841BFC1EEBD8A094A3CA60AEADA /* URLRequest+Alamofire.swift */; };
+		BCCF98E12E2331859DAEA034AADE6934 /* AuthenticationChallengeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D61ED19948A1A5D59F58C60B280C9A6 /* AuthenticationChallengeHandler.swift */; };
+		C16A047C4E8D856309A486182A490993 /* MultipartFormData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E0440F4381D065FED6264EFBCDB7960 /* MultipartFormData.swift */; };
+		C49666CC6F3F702BEFD019740B81DE0B /* UIApplication+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C82484185F0010100679F8AFFD8696B /* UIApplication+Extension.swift */; };
+		C7F66519CE6148F21D7DB11423F1D34D /* Response.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6F2B77F50C8E86FDD27C5A573013C07 /* Response.swift */; };
+		CDBA3E5CE20DADDDE86F5A3A2AD2595C /* HandleURLScheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 361AF1042B8CE71350E00D2271939F20 /* HandleURLScheme.swift */; };
+		D15FEA31AA9625BBF041FB91E48A9995 /* Validation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20097F794E1A1791AB97EBE230264E61 /* Validation.swift */; };
+		DCD0C33A2B50811D53CF68F021284B47 /* DispatchQueue+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ABD9F54297FF27309F1F8A34F99417C /* DispatchQueue+Alamofire.swift */; };
+		DD58A00EACBEE274C381B491519C6B8C /* RedirectHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79EB40D0E4136A2EBA646F9A9D0DA652 /* RedirectHandler.swift */; };
+		DE5F67A6A142EA33499E8256216D897C /* UAEPassUserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 225428CBE87F963379346C7AB25E6472 /* UAEPassUserProfile.swift */; };
+		E0C65E16219718869CD2AFCA2C5465CB /* Request.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B14ACFFB6A91762B582B46A3466A3F /* Request.swift */; };
+		E1769C267E82B0C24FE0FFBF949F0A6E /* StringEncoding+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A51515830AB9FE94E01DF6F48146153 /* StringEncoding+Alamofire.swift */; };
+		E28AE54C7302B852DEE821DBBEA9B2E4 /* UAEPASSRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E6CC36945DFF0063CC0FBE5F02A7932 /* UAEPASSRouter.swift */; };
+		E857ADCAD7B647883D5B2AEC3F16D1D5 /* URLSessionConfiguration+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 970C386BD824FE4AD000560950399556 /* URLSessionConfiguration+Alamofire.swift */; };
+		EC11B17DA78F7EEBEBC3EFAF68C6DF9F /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4591D5844289F02F52985F30FFDA6BB5 /* Session.swift */; };
+		ED6FF14898EA644F57C4E2176333D3D1 /* UAEPassSigningRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 512FED407365F287A9D02F58B13C33EF /* UAEPassSigningRequest.swift */; };
+		ED7E6CCB29DE73EFA77F9977E822728E /* Pods-UaePassDemo-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A76040E833ECA00C876506D351B1F7C3 /* Pods-UaePassDemo-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F36D96A4346C90A2D11CB3B6A2ECF4CF /* AuthenticationInterceptor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5DA36ADD8B0E94CE139C28448821E13 /* AuthenticationInterceptor.swift */; };
+		F3BCC7C73A16A3C95335B086DC3A569E /* UAEPassWebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 294CA1C1658F310E1C37B577F724FBB4 /* UAEPassWebViewController.swift */; };
+		F5D2A31C7EB1DE010771140B6E7ABAD8 /* URLEncodedFormEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61F2B90B6F80D8F30747B3E178F5528F /* URLEncodedFormEncoder.swift */; };
+		F63BE0585331CAA3482EF736803F8243 /* RequestInterceptor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C1741D7ACD43E5D0E9DBE557F396581 /* RequestInterceptor.swift */; };
+		F6D4A4C66AA00F4BEAE8FD5427D3A589 /* Appearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F7FA626C1A77A5D2986EBC5D9603EF /* Appearance.swift */; };
+		FEDBAD32E2EDA85AD6E362B82892A74A /* Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BEF4837C47DFB74B73C8B82A591E94C /* Alamofire.swift */; };
+		FEF93C184297DED72213774CCA45A4C5 /* UAEPassConfigProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 138078D743CA877BA77FC42B7BA82808 /* UAEPassConfigProtocol.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		41390E7DDE159E5B6A1E6C2D8E096721 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EAAA1AD3A8A1B59AB91319EE40752C6D;
+			remoteInfo = Alamofire;
+		};
+		45716F09C8F12D22240DD039C9962C94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EAAA1AD3A8A1B59AB91319EE40752C6D;
+			remoteInfo = Alamofire;
+		};
+		8F7A4BE66479D16130EA11F1C92DC43E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 07198D743D7772CE32EDB1B931F75123;
+			remoteInfo = UAEPassClient;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		049DF6908777173B360511994478066B /* UAEPassClient-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "UAEPassClient-umbrella.h"; sourceTree = "<group>"; };
+		05257F745201C9B0E37422211E891AB7 /* Pods-UaePassDemo.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-UaePassDemo.modulemap"; sourceTree = "<group>"; };
+		062C7841BFC1EEBD8A094A3CA60AEADA /* URLRequest+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLRequest+Alamofire.swift"; path = "Source/URLRequest+Alamofire.swift"; sourceTree = "<group>"; };
+		076EF56AED90DA93C105DFEF35807CB4 /* UAEPassClient.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = UAEPassClient.debug.xcconfig; sourceTree = "<group>"; };
+		0E0440F4381D065FED6264EFBCDB7960 /* MultipartFormData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MultipartFormData.swift; path = Source/MultipartFormData.swift; sourceTree = "<group>"; };
+		0EC45C560942C5BCAB401419728808D3 /* EventMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EventMonitor.swift; path = Source/EventMonitor.swift; sourceTree = "<group>"; };
+		133CC34B3E5D366CD3E1ACEF3D7B919B /* UAEPassWebViewController.xib */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.xib; path = UAEPassWebViewController.xib; sourceTree = "<group>"; };
+		138078D743CA877BA77FC42B7BA82808 /* UAEPassConfigProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UAEPassConfigProtocol.swift; path = UAEPassClient/UAEPassConfigProtocol.swift; sourceTree = "<group>"; };
+		14C0ADE867642988F572E5B0C9FE6D51 /* UAEPASSNetworkRequests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UAEPASSNetworkRequests.swift; sourceTree = "<group>"; };
+		183A346D3290E4DE2A1B2F524932ED01 /* Pods-UaePassDemo-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-UaePassDemo-Info.plist"; sourceTree = "<group>"; };
+		19E206A742252F07233450833E251ECD /* ReadJSONHelper.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReadJSONHelper.swift; sourceTree = "<group>"; };
+		1D61ED19948A1A5D59F58C60B280C9A6 /* AuthenticationChallengeHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuthenticationChallengeHandler.swift; sourceTree = "<group>"; };
+		20097F794E1A1791AB97EBE230264E61 /* Validation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Validation.swift; path = Source/Validation.swift; sourceTree = "<group>"; };
+		225428CBE87F963379346C7AB25E6472 /* UAEPassUserProfile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UAEPassUserProfile.swift; sourceTree = "<group>"; };
+		2436BDEA648946F892A5B10E3A4BC177 /* UAEPAssSigningParameters.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UAEPAssSigningParameters.swift; sourceTree = "<group>"; };
+		2501EEAD976057667428DD4837A7BCC3 /* SignatureField.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SignatureField.swift; sourceTree = "<group>"; };
+		26CD20115A6D6FFC1FD3DA2B523D76E0 /* SignatureLocation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SignatureLocation.swift; sourceTree = "<group>"; };
+		294CA1C1658F310E1C37B577F724FBB4 /* UAEPassWebViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UAEPassWebViewController.swift; sourceTree = "<group>"; };
+		29EBC286A9BAE2611EFC71F7C9FB60B8 /* Notifications.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Notifications.swift; path = Source/Notifications.swift; sourceTree = "<group>"; };
+		2B0F05A3DBDE8E8AD6A8511F035D63D3 /* Alamofire-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Alamofire-prefix.pch"; sourceTree = "<group>"; };
+		333DAB6EC98A071AAD9A29C41818F346 /* HTTPHeaders.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HTTPHeaders.swift; path = Source/HTTPHeaders.swift; sourceTree = "<group>"; };
+		340F2B3DD2A207F0D49B404268F78686 /* Pods-UaePassDemo-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-UaePassDemo-acknowledgements.plist"; sourceTree = "<group>"; };
+		349B2325F6647FEE3C9209201FF5D4C2 /* AFError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AFError.swift; path = Source/AFError.swift; sourceTree = "<group>"; };
+		35D3BF8155C9FFAFC68C90A50FF6C1A9 /* Pods-UaePassDemo-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-UaePassDemo-resources.sh"; sourceTree = "<group>"; };
+		361AF1042B8CE71350E00D2271939F20 /* HandleURLScheme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HandleURLScheme.swift; sourceTree = "<group>"; };
+		401A0C3C3516540407583753D10DEB2B /* NetworkReachabilityManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NetworkReachabilityManager.swift; path = Source/NetworkReachabilityManager.swift; sourceTree = "<group>"; };
+		4388F96485F322CF010F9CA6AF089C46 /* HTTPMethod.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HTTPMethod.swift; path = Source/HTTPMethod.swift; sourceTree = "<group>"; };
+		457690B0C16B1C78E66A61A6515D2CDC /* UAEPassClient-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "UAEPassClient-prefix.pch"; sourceTree = "<group>"; };
+		4591D5844289F02F52985F30FFDA6BB5 /* Session.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Session.swift; path = Source/Session.swift; sourceTree = "<group>"; };
+		4ABD9F54297FF27309F1F8A34F99417C /* DispatchQueue+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "DispatchQueue+Alamofire.swift"; path = "Source/DispatchQueue+Alamofire.swift"; sourceTree = "<group>"; };
+		4D3E0E1E34DD4394C6023B622C262222 /* Alamofire.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Alamofire.debug.xcconfig; sourceTree = "<group>"; };
+		512FED407365F287A9D02F58B13C33EF /* UAEPassSigningRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UAEPassSigningRequest.swift; sourceTree = "<group>"; };
+		51BB5063650D66E661FD979273F90078 /* MultipartUpload.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MultipartUpload.swift; path = Source/MultipartUpload.swift; sourceTree = "<group>"; };
+		51D45A2AF061C99B2355F19EC47243D9 /* Protected.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Protected.swift; path = Source/Protected.swift; sourceTree = "<group>"; };
+		597443999A6AD973E09BE89C297F8936 /* SPConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SPConfig.swift; path = UAEPassClient/SPConfig.swift; sourceTree = "<group>"; };
+		5A51515830AB9FE94E01DF6F48146153 /* StringEncoding+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "StringEncoding+Alamofire.swift"; path = "Source/StringEncoding+Alamofire.swift"; sourceTree = "<group>"; };
+		5BEF4837C47DFB74B73C8B82A591E94C /* Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Alamofire.swift; path = Source/Alamofire.swift; sourceTree = "<group>"; };
+		5D6165861B0AA76C38627C23A8029EB8 /* Pods-UaePassDemo */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-UaePassDemo"; path = Pods_UaePassDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D797E9A5C5782CE845840781FA1CC81 /* Alamofire */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Alamofire; path = Alamofire.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		61F2B90B6F80D8F30747B3E178F5528F /* URLEncodedFormEncoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = URLEncodedFormEncoder.swift; path = Source/URLEncodedFormEncoder.swift; sourceTree = "<group>"; };
+		673CB7AF23C7E1475678C8CCC286CF41 /* Result+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Result+Alamofire.swift"; path = "Source/Result+Alamofire.swift"; sourceTree = "<group>"; };
+		6DBBD194D85102F78278CBF009032CD5 /* UAEPassClient.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = UAEPassClient.release.xcconfig; sourceTree = "<group>"; };
+		7197951AB8559109A9F40B71A85C843E /* ResponseSerialization.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ResponseSerialization.swift; path = Source/ResponseSerialization.swift; sourceTree = "<group>"; };
+		7699DD4E41D5F843C36857032A86A9D7 /* Pods-UaePassDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-UaePassDemo.release.xcconfig"; sourceTree = "<group>"; };
+		79402ABCC96DE10FB667E7D79A16A96B /* UAEPassClient.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = UAEPassClient.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		79BFAE4F0928F95479DE70C637654FC5 /* Alamofire.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Alamofire.modulemap; sourceTree = "<group>"; };
+		79EB40D0E4136A2EBA646F9A9D0DA652 /* RedirectHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RedirectHandler.swift; path = Source/RedirectHandler.swift; sourceTree = "<group>"; };
+		7C070BB2EC332471C301470B2E077C1B /* ConfigrationInstanceProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConfigrationInstanceProtocol.swift; sourceTree = "<group>"; };
+		7DCD6F017DF3B1DF783B98B97A392293 /* UIResponder+Extension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "UIResponder+Extension.swift"; sourceTree = "<group>"; };
+		818D5C3F487BE10F70B71F2F118176BB /* SignatureDetails.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SignatureDetails.swift; sourceTree = "<group>"; };
+		845043F6DD76EF451A61A8C4EEB3BF6C /* Alamofire-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Alamofire-umbrella.h"; sourceTree = "<group>"; };
+		84B14ACFFB6A91762B582B46A3466A3F /* Request.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Request.swift; path = Source/Request.swift; sourceTree = "<group>"; };
+		853E90458FAA692288616338DC46AFF7 /* UploadSignDocumentResponse.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UploadSignDocumentResponse.swift; sourceTree = "<group>"; };
+		876F4F5D5DA538F51C4D4F27C9F64377 /* OperationQueue+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "OperationQueue+Alamofire.swift"; path = "Source/OperationQueue+Alamofire.swift"; sourceTree = "<group>"; };
+		8C82484185F0010100679F8AFFD8696B /* UIApplication+Extension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "UIApplication+Extension.swift"; sourceTree = "<group>"; };
+		8D3D57353834825F7B52B816066B7789 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/CFNetwork.framework; sourceTree = DEVELOPER_DIR; };
+		939F3D6DDE2A83B5608145A83C556074 /* UAEPassClient */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = UAEPassClient; path = UAEPassClient.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		970C386BD824FE4AD000560950399556 /* URLSessionConfiguration+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLSessionConfiguration+Alamofire.swift"; path = "Source/URLSessionConfiguration+Alamofire.swift"; sourceTree = "<group>"; };
+		997380E035C552D9363F1B81D715F78E /* UAEPassToken.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UAEPassToken.swift; sourceTree = "<group>"; };
+		998E57E5CB536D68D4A97BC1B56E62B8 /* ParameterEncoding.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParameterEncoding.swift; path = Source/ParameterEncoding.swift; sourceTree = "<group>"; };
+		9C1741D7ACD43E5D0E9DBE557F396581 /* RequestInterceptor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestInterceptor.swift; path = Source/RequestInterceptor.swift; sourceTree = "<group>"; };
+		9C44EFF4AE1CC95C361F6A007EDBD6E7 /* RetryPolicy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RetryPolicy.swift; path = Source/RetryPolicy.swift; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9E6CC36945DFF0063CC0FBE5F02A7932 /* UAEPASSRouter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UAEPASSRouter.swift; sourceTree = "<group>"; };
+		A3F7FA626C1A77A5D2986EBC5D9603EF /* Appearance.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Appearance.swift; sourceTree = "<group>"; };
+		A4153404C4C0A47E701390CEDAB4A093 /* Alamofire.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Alamofire.release.xcconfig; sourceTree = "<group>"; };
+		A67EE4615E63B6D8DBEB4FF9F16D48BE /* UAEPassClient-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "UAEPassClient-dummy.m"; sourceTree = "<group>"; };
+		A6F2B77F50C8E86FDD27C5A573013C07 /* Response.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Response.swift; path = Source/Response.swift; sourceTree = "<group>"; };
+		A76040E833ECA00C876506D351B1F7C3 /* Pods-UaePassDemo-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-UaePassDemo-umbrella.h"; sourceTree = "<group>"; };
+		A84387998048FF22903875A3CB8272FD /* SignaturePage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SignaturePage.swift; sourceTree = "<group>"; };
+		AA3D4DD6B94D1D7A14AD7947F2280F58 /* ServiceErrorType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ServiceErrorType.swift; path = UAEPassClient/ServiceErrorType.swift; sourceTree = "<group>"; };
+		B0EBFC4256A48F45E26B860D38479E52 /* Combine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Combine.swift; path = Source/Combine.swift; sourceTree = "<group>"; };
+		B4B8687B00F57762F34D3282826817C5 /* RequestTaskMap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestTaskMap.swift; path = Source/RequestTaskMap.swift; sourceTree = "<group>"; };
+		B5DA36ADD8B0E94CE139C28448821E13 /* AuthenticationInterceptor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AuthenticationInterceptor.swift; path = Source/AuthenticationInterceptor.swift; sourceTree = "<group>"; };
+		B683A1E2B0EA649CD9D5E42FBE4BACE9 /* UAEPassConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UAEPassConfiguration.swift; path = UAEPassClient/UAEPassConfiguration.swift; sourceTree = "<group>"; };
+		B7B2A463FD1F341AB58CAF2528838FCE /* UAEPassConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UAEPassConfig.swift; path = UAEPassClient/UAEPassConfig.swift; sourceTree = "<group>"; };
+		BCC350EEADBAF761D20138C94C4A0086 /* URLConvertible+URLRequestConvertible.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLConvertible+URLRequestConvertible.swift"; path = "Source/URLConvertible+URLRequestConvertible.swift"; sourceTree = "<group>"; };
+		C1B984DFE9DC54674ED7E2DE1B0B938C /* Pods-UaePassDemo-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-UaePassDemo-acknowledgements.markdown"; sourceTree = "<group>"; };
+		D26220434118FCFC30E4850800AC3068 /* ParameterEncoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParameterEncoder.swift; path = Source/ParameterEncoder.swift; sourceTree = "<group>"; };
+		D5B1F2F0ACCC15F23F9D84289CC2672C /* Pods-UaePassDemo-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-UaePassDemo-frameworks.sh"; sourceTree = "<group>"; };
+		D5DB077680B8816C2D0071AFE735F941 /* URL+Extension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "URL+Extension.swift"; sourceTree = "<group>"; };
+		DA4D233027C8491F55B2473FCDA12389 /* CachedResponseHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CachedResponseHandler.swift; path = Source/CachedResponseHandler.swift; sourceTree = "<group>"; };
+		DC733839FEEB64DCDFDF35EF5713B891 /* UAEPassClient-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "UAEPassClient-Info.plist"; sourceTree = "<group>"; };
+		DD7905D1A4BCE8CE5043DFEBF9AE0B7A /* Pods-UaePassDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-UaePassDemo.debug.xcconfig"; sourceTree = "<group>"; };
+		DFC11D87B8E53578044EA373E7DE6642 /* Alamofire-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Alamofire-dummy.m"; sourceTree = "<group>"; };
+		E64CF88AFBEDFA5B6EC893856D529775 /* UAEPassClient.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = UAEPassClient.modulemap; sourceTree = "<group>"; };
+		E89F4CB5DD28D64EA893600C81453AA0 /* SignatureRectangle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SignatureRectangle.swift; sourceTree = "<group>"; };
+		EDDB3C02C9BA637342AB8B11067EA794 /* UserInterfaceInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserInterfaceInfo.swift; sourceTree = "<group>"; };
+		EFFA96E7D5F00AD68653A931C536FA67 /* Pods-UaePassDemo-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-UaePassDemo-dummy.m"; sourceTree = "<group>"; };
+		F43DFB0A067881554C0CF2E83093E1D6 /* AlamofireExtended.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AlamofireExtended.swift; path = Source/AlamofireExtended.swift; sourceTree = "<group>"; };
+		F71BBCEF1586B8C48F6C090283FD70AA /* Alamofire-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Alamofire-Info.plist"; sourceTree = "<group>"; };
+		FA24B13480173106997D3F6538CDE3CD /* ServerTrustEvaluation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ServerTrustEvaluation.swift; path = Source/ServerTrustEvaluation.swift; sourceTree = "<group>"; };
+		FD0CE05D5D076B1B5190EE5DF97FD54E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		FF72312136F76CCB5AC50BCDD37ED4A2 /* SessionDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SessionDelegate.swift; path = Source/SessionDelegate.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		39D530C2A3085A1033683EC9AE0BC313 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33F86FAB918B148A63A1575667F9B570 /* CFNetwork.framework in Frameworks */,
+				9C0BE8FA0030B2BC1DF7C159FA059389 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AE78F7EFAC552774DA12F94CE0CF8979 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15D22779278D95C97063DD2E3872060E /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECEBD5D7CF021AB4CEA23BA8234E8F4F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				661A4A6C27D2E15BE9EBEFC4E8CDB9BF /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		08533FCEBA184FCA57F502A18F06C58B /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				8C82484185F0010100679F8AFFD8696B /* UIApplication+Extension.swift */,
+				7DCD6F017DF3B1DF783B98B97A392293 /* UIResponder+Extension.swift */,
+				D5DB077680B8816C2D0071AFE735F941 /* URL+Extension.swift */,
+			);
+			name = Extensions;
+			path = UAEPassClient/Extensions;
+			sourceTree = "<group>";
+		};
+		1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				61C8CC330A5CA84DA2F5F1D32AB07069 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		1926E8B562FE8695C6B12B4F764D1CBD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5D797E9A5C5782CE845840781FA1CC81 /* Alamofire */,
+				5D6165861B0AA76C38627C23A8029EB8 /* Pods-UaePassDemo */,
+				939F3D6DDE2A83B5608145A83C556074 /* UAEPassClient */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2C6EA3A5B763AB39556E4B5689D60D7A /* Pods-UaePassDemo */ = {
+			isa = PBXGroup;
+			children = (
+				05257F745201C9B0E37422211E891AB7 /* Pods-UaePassDemo.modulemap */,
+				C1B984DFE9DC54674ED7E2DE1B0B938C /* Pods-UaePassDemo-acknowledgements.markdown */,
+				340F2B3DD2A207F0D49B404268F78686 /* Pods-UaePassDemo-acknowledgements.plist */,
+				EFFA96E7D5F00AD68653A931C536FA67 /* Pods-UaePassDemo-dummy.m */,
+				D5B1F2F0ACCC15F23F9D84289CC2672C /* Pods-UaePassDemo-frameworks.sh */,
+				183A346D3290E4DE2A1B2F524932ED01 /* Pods-UaePassDemo-Info.plist */,
+				35D3BF8155C9FFAFC68C90A50FF6C1A9 /* Pods-UaePassDemo-resources.sh */,
+				A76040E833ECA00C876506D351B1F7C3 /* Pods-UaePassDemo-umbrella.h */,
+				DD7905D1A4BCE8CE5043DFEBF9AE0B7A /* Pods-UaePassDemo.debug.xcconfig */,
+				7699DD4E41D5F843C36857032A86A9D7 /* Pods-UaePassDemo.release.xcconfig */,
+			);
+			name = "Pods-UaePassDemo";
+			path = "Target Support Files/Pods-UaePassDemo";
+			sourceTree = "<group>";
+		};
+		2FB1F05C23F8A60E94CD93281C1A8FA8 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				2C6EA3A5B763AB39556E4B5689D60D7A /* Pods-UaePassDemo */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		35D301A7C87390C90C7BEDDB5D68F698 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				512FED407365F287A9D02F58B13C33EF /* UAEPassSigningRequest.swift */,
+				997380E035C552D9363F1B81D715F78E /* UAEPassToken.swift */,
+				225428CBE87F963379346C7AB25E6472 /* UAEPassUserProfile.swift */,
+				853E90458FAA692288616338DC46AFF7 /* UploadSignDocumentResponse.swift */,
+				5A6A05D015F9E990D7E6CEAB2987687E /* SigningModels */,
+			);
+			name = Models;
+			path = UAEPassClient/Models;
+			sourceTree = "<group>";
+		};
+		3CB4B2078D1F9023029014083D665B07 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				6D381A5C56E943405CB4A72AC2BF4A9B /* UAEPassClient */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		5A6A05D015F9E990D7E6CEAB2987687E /* SigningModels */ = {
+			isa = PBXGroup;
+			children = (
+				A3F7FA626C1A77A5D2986EBC5D9603EF /* Appearance.swift */,
+				818D5C3F487BE10F70B71F2F118176BB /* SignatureDetails.swift */,
+				2501EEAD976057667428DD4837A7BCC3 /* SignatureField.swift */,
+				26CD20115A6D6FFC1FD3DA2B523D76E0 /* SignatureLocation.swift */,
+				A84387998048FF22903875A3CB8272FD /* SignaturePage.swift */,
+				E89F4CB5DD28D64EA893600C81453AA0 /* SignatureRectangle.swift */,
+				2436BDEA648946F892A5B10E3A4BC177 /* UAEPAssSigningParameters.swift */,
+			);
+			name = SigningModels;
+			path = SigningModels;
+			sourceTree = "<group>";
+		};
+		5A6F22EC0F5633257B85B6E660A2165F /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				79BFAE4F0928F95479DE70C637654FC5 /* Alamofire.modulemap */,
+				DFC11D87B8E53578044EA373E7DE6642 /* Alamofire-dummy.m */,
+				F71BBCEF1586B8C48F6C090283FD70AA /* Alamofire-Info.plist */,
+				2B0F05A3DBDE8E8AD6A8511F035D63D3 /* Alamofire-prefix.pch */,
+				845043F6DD76EF451A61A8C4EEB3BF6C /* Alamofire-umbrella.h */,
+				4D3E0E1E34DD4394C6023B622C262222 /* Alamofire.debug.xcconfig */,
+				A4153404C4C0A47E701390CEDAB4A093 /* Alamofire.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/Alamofire";
+			sourceTree = "<group>";
+		};
+		61C8CC330A5CA84DA2F5F1D32AB07069 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				8D3D57353834825F7B52B816066B7789 /* CFNetwork.framework */,
+				FD0CE05D5D076B1B5190EE5DF97FD54E /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		6D381A5C56E943405CB4A72AC2BF4A9B /* UAEPassClient */ = {
+			isa = PBXGroup;
+			children = (
+				AA3D4DD6B94D1D7A14AD7947F2280F58 /* ServiceErrorType.swift */,
+				597443999A6AD973E09BE89C297F8936 /* SPConfig.swift */,
+				B7B2A463FD1F341AB58CAF2528838FCE /* UAEPassConfig.swift */,
+				138078D743CA877BA77FC42B7BA82808 /* UAEPassConfigProtocol.swift */,
+				B683A1E2B0EA649CD9D5E42FBE4BACE9 /* UAEPassConfiguration.swift */,
+				08533FCEBA184FCA57F502A18F06C58B /* Extensions */,
+				FDF2498A77826A70CE87562217BCEE66 /* Helpers */,
+				35D301A7C87390C90C7BEDDB5D68F698 /* Models */,
+				6E8426189C490B9B340CBE7BF1126857 /* Network Requests */,
+				72E98BC439DCECE9D262AC3109431459 /* Pod */,
+				B216431C25FB1831DAE1E77C73EC7A34 /* Protocols */,
+				9921C0D9D740D786EB715B151E0E46D2 /* Router */,
+				A1233D0AD5524FCF6F4BB01DCE4AA9D7 /* Support Files */,
+				97C11C58346BD9B451D7D1631D7AD05A /* ViewControllers */,
+			);
+			name = UAEPassClient;
+			path = ../LocalPods/UAEPassClient;
+			sourceTree = "<group>";
+		};
+		6E8426189C490B9B340CBE7BF1126857 /* Network Requests */ = {
+			isa = PBXGroup;
+			children = (
+				14C0ADE867642988F572E5B0C9FE6D51 /* UAEPASSNetworkRequests.swift */,
+			);
+			name = "Network Requests";
+			path = "UAEPassClient/Network Requests";
+			sourceTree = "<group>";
+		};
+		6FF97FACCA57A9A7BC9912B94BE14E47 /* Alamofire */ = {
+			isa = PBXGroup;
+			children = (
+				349B2325F6647FEE3C9209201FF5D4C2 /* AFError.swift */,
+				5BEF4837C47DFB74B73C8B82A591E94C /* Alamofire.swift */,
+				F43DFB0A067881554C0CF2E83093E1D6 /* AlamofireExtended.swift */,
+				B5DA36ADD8B0E94CE139C28448821E13 /* AuthenticationInterceptor.swift */,
+				DA4D233027C8491F55B2473FCDA12389 /* CachedResponseHandler.swift */,
+				B0EBFC4256A48F45E26B860D38479E52 /* Combine.swift */,
+				4ABD9F54297FF27309F1F8A34F99417C /* DispatchQueue+Alamofire.swift */,
+				0EC45C560942C5BCAB401419728808D3 /* EventMonitor.swift */,
+				333DAB6EC98A071AAD9A29C41818F346 /* HTTPHeaders.swift */,
+				4388F96485F322CF010F9CA6AF089C46 /* HTTPMethod.swift */,
+				0E0440F4381D065FED6264EFBCDB7960 /* MultipartFormData.swift */,
+				51BB5063650D66E661FD979273F90078 /* MultipartUpload.swift */,
+				401A0C3C3516540407583753D10DEB2B /* NetworkReachabilityManager.swift */,
+				29EBC286A9BAE2611EFC71F7C9FB60B8 /* Notifications.swift */,
+				876F4F5D5DA538F51C4D4F27C9F64377 /* OperationQueue+Alamofire.swift */,
+				D26220434118FCFC30E4850800AC3068 /* ParameterEncoder.swift */,
+				998E57E5CB536D68D4A97BC1B56E62B8 /* ParameterEncoding.swift */,
+				51D45A2AF061C99B2355F19EC47243D9 /* Protected.swift */,
+				79EB40D0E4136A2EBA646F9A9D0DA652 /* RedirectHandler.swift */,
+				84B14ACFFB6A91762B582B46A3466A3F /* Request.swift */,
+				9C1741D7ACD43E5D0E9DBE557F396581 /* RequestInterceptor.swift */,
+				B4B8687B00F57762F34D3282826817C5 /* RequestTaskMap.swift */,
+				A6F2B77F50C8E86FDD27C5A573013C07 /* Response.swift */,
+				7197951AB8559109A9F40B71A85C843E /* ResponseSerialization.swift */,
+				673CB7AF23C7E1475678C8CCC286CF41 /* Result+Alamofire.swift */,
+				9C44EFF4AE1CC95C361F6A007EDBD6E7 /* RetryPolicy.swift */,
+				FA24B13480173106997D3F6538CDE3CD /* ServerTrustEvaluation.swift */,
+				4591D5844289F02F52985F30FFDA6BB5 /* Session.swift */,
+				FF72312136F76CCB5AC50BCDD37ED4A2 /* SessionDelegate.swift */,
+				5A51515830AB9FE94E01DF6F48146153 /* StringEncoding+Alamofire.swift */,
+				BCC350EEADBAF761D20138C94C4A0086 /* URLConvertible+URLRequestConvertible.swift */,
+				61F2B90B6F80D8F30747B3E178F5528F /* URLEncodedFormEncoder.swift */,
+				062C7841BFC1EEBD8A094A3CA60AEADA /* URLRequest+Alamofire.swift */,
+				970C386BD824FE4AD000560950399556 /* URLSessionConfiguration+Alamofire.swift */,
+				20097F794E1A1791AB97EBE230264E61 /* Validation.swift */,
+				5A6F22EC0F5633257B85B6E660A2165F /* Support Files */,
+			);
+			name = Alamofire;
+			path = Alamofire;
+			sourceTree = "<group>";
+		};
+		72E98BC439DCECE9D262AC3109431459 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				79402ABCC96DE10FB667E7D79A16A96B /* UAEPassClient.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		97C11C58346BD9B451D7D1631D7AD05A /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				294CA1C1658F310E1C37B577F724FBB4 /* UAEPassWebViewController.swift */,
+				133CC34B3E5D366CD3E1ACEF3D7B919B /* UAEPassWebViewController.xib */,
+			);
+			name = ViewControllers;
+			path = UAEPassClient/ViewControllers;
+			sourceTree = "<group>";
+		};
+		9921C0D9D740D786EB715B151E0E46D2 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				9E6CC36945DFF0063CC0FBE5F02A7932 /* UAEPASSRouter.swift */,
+			);
+			name = Router;
+			path = UAEPassClient/Router;
+			sourceTree = "<group>";
+		};
+		A1233D0AD5524FCF6F4BB01DCE4AA9D7 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				E64CF88AFBEDFA5B6EC893856D529775 /* UAEPassClient.modulemap */,
+				A67EE4615E63B6D8DBEB4FF9F16D48BE /* UAEPassClient-dummy.m */,
+				DC733839FEEB64DCDFDF35EF5713B891 /* UAEPassClient-Info.plist */,
+				457690B0C16B1C78E66A61A6515D2CDC /* UAEPassClient-prefix.pch */,
+				049DF6908777173B360511994478066B /* UAEPassClient-umbrella.h */,
+				076EF56AED90DA93C105DFEF35807CB4 /* UAEPassClient.debug.xcconfig */,
+				6DBBD194D85102F78278CBF009032CD5 /* UAEPassClient.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../Pods/Target Support Files/UAEPassClient";
+			sourceTree = "<group>";
+		};
+		B216431C25FB1831DAE1E77C73EC7A34 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				7C070BB2EC332471C301470B2E077C1B /* ConfigrationInstanceProtocol.swift */,
+			);
+			name = Protocols;
+			path = UAEPassClient/Protocols;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				3CB4B2078D1F9023029014083D665B07 /* Development Pods */,
+				1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */,
+				D6535AE6278B88B90F3A376D1347504F /* Pods */,
+				1926E8B562FE8695C6B12B4F764D1CBD /* Products */,
+				2FB1F05C23F8A60E94CD93281C1A8FA8 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D6535AE6278B88B90F3A376D1347504F /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				6FF97FACCA57A9A7BC9912B94BE14E47 /* Alamofire */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		FDF2498A77826A70CE87562217BCEE66 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				1D61ED19948A1A5D59F58C60B280C9A6 /* AuthenticationChallengeHandler.swift */,
+				361AF1042B8CE71350E00D2271939F20 /* HandleURLScheme.swift */,
+				19E206A742252F07233450833E251ECD /* ReadJSONHelper.swift */,
+				EDDB3C02C9BA637342AB8B11067EA794 /* UserInterfaceInfo.swift */,
+			);
+			name = Helpers;
+			path = UAEPassClient/Helpers;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		14FF1799C5ADBC71E1DB963F2AF8853D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0B399DCF32F8FE4F09B03B6E7B65E0D1 /* Alamofire-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4A8D47CF8CDEF77AAE0AF6DF7FC1365 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				149D3D950AEE1E48F02EE3B763A1AA69 /* UAEPassClient-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAC0A76390B9A4EAF9FDB0DC6676100E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED7E6CCB29DE73EFA77F9977E822728E /* Pods-UaePassDemo-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		07198D743D7772CE32EDB1B931F75123 /* UAEPassClient */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10B574E11D997421995AA8F58C8BE15 /* Build configuration list for PBXNativeTarget "UAEPassClient" */;
+			buildPhases = (
+				B4A8D47CF8CDEF77AAE0AF6DF7FC1365 /* Headers */,
+				F85104C2E7EA90EB713E604348CC334E /* Sources */,
+				ECEBD5D7CF021AB4CEA23BA8234E8F4F /* Frameworks */,
+				92BC7FB5609530D7EB7C13086C988488 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				90CF0BB8D90DFC02A0FDDE3C1CBBFC20 /* PBXTargetDependency */,
+			);
+			name = UAEPassClient;
+			productName = UAEPassClient;
+			productReference = 939F3D6DDE2A83B5608145A83C556074 /* UAEPassClient */;
+			productType = "com.apple.product-type.framework";
+		};
+		EAAA1AD3A8A1B59AB91319EE40752C6D /* Alamofire */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C98220D3187BF01A20E296DC128BED4 /* Build configuration list for PBXNativeTarget "Alamofire" */;
+			buildPhases = (
+				14FF1799C5ADBC71E1DB963F2AF8853D /* Headers */,
+				5FE9836A67EA3E51CA889A1AB95BC874 /* Sources */,
+				39D530C2A3085A1033683EC9AE0BC313 /* Frameworks */,
+				93ECA2D9F79614966DFA76280ABFEF67 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Alamofire;
+			productName = Alamofire;
+			productReference = 5D797E9A5C5782CE845840781FA1CC81 /* Alamofire */;
+			productType = "com.apple.product-type.framework";
+		};
+		F3A6B08B07F12D6D04458EA65CEB0FEC /* Pods-UaePassDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0C9B8A1B3EA5F6EEE06350A3DD1D7E92 /* Build configuration list for PBXNativeTarget "Pods-UaePassDemo" */;
+			buildPhases = (
+				DAC0A76390B9A4EAF9FDB0DC6676100E /* Headers */,
+				6EF684FFD661D721A1C709C39EEC2CD5 /* Sources */,
+				AE78F7EFAC552774DA12F94CE0CF8979 /* Frameworks */,
+				901C13553DEDD6BD0873E5ECB24CEF86 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				16FAD52C8E382053E5B1EA77D6A31ACA /* PBXTargetDependency */,
+				66BEFD5687660D6C540F09595056A5DA /* PBXTargetDependency */,
+			);
+			name = "Pods-UaePassDemo";
+			productName = Pods_UaePassDemo;
+			productReference = 5D6165861B0AA76C38627C23A8029EB8 /* Pods-UaePassDemo */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1300;
+				LastUpgradeCheck = 1300;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 1926E8B562FE8695C6B12B4F764D1CBD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EAAA1AD3A8A1B59AB91319EE40752C6D /* Alamofire */,
+				F3A6B08B07F12D6D04458EA65CEB0FEC /* Pods-UaePassDemo */,
+				07198D743D7772CE32EDB1B931F75123 /* UAEPassClient */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		901C13553DEDD6BD0873E5ECB24CEF86 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92BC7FB5609530D7EB7C13086C988488 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A99C9E67267A36EF1FA0DEE4B2DE376B /* UAEPassWebViewController.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		93ECA2D9F79614966DFA76280ABFEF67 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5FE9836A67EA3E51CA889A1AB95BC874 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A664924D6CCE2922A3F81EC932F4D476 /* AFError.swift in Sources */,
+				FEDBAD32E2EDA85AD6E362B82892A74A /* Alamofire.swift in Sources */,
+				1773084DECF68CADD45567FBEC56036D /* Alamofire-dummy.m in Sources */,
+				A3153333FC136836B0028E6AB2A56BEE /* AlamofireExtended.swift in Sources */,
+				F36D96A4346C90A2D11CB3B6A2ECF4CF /* AuthenticationInterceptor.swift in Sources */,
+				13E62623092B680C6A5C349D48B8A4FD /* CachedResponseHandler.swift in Sources */,
+				97584BC08D2B494417BDEE268CFF38C9 /* Combine.swift in Sources */,
+				DCD0C33A2B50811D53CF68F021284B47 /* DispatchQueue+Alamofire.swift in Sources */,
+				9CFDA7C92E0EEA31F709663B0E727ABA /* EventMonitor.swift in Sources */,
+				52BE6F747C26DF2A24532458E55DC10F /* HTTPHeaders.swift in Sources */,
+				02621C4B82398D0657F474E21493A3A2 /* HTTPMethod.swift in Sources */,
+				C16A047C4E8D856309A486182A490993 /* MultipartFormData.swift in Sources */,
+				30A331CD9286145E92DB11D671664C63 /* MultipartUpload.swift in Sources */,
+				B6473B8E8353317F75D6800D4F7054CB /* NetworkReachabilityManager.swift in Sources */,
+				471611F482CDC15BF464E3BA9CB83968 /* Notifications.swift in Sources */,
+				2550F0D474DE846FEC5C76CBE85F927E /* OperationQueue+Alamofire.swift in Sources */,
+				8B9CDBE3FFD712120CD66DD8B06C44E4 /* ParameterEncoder.swift in Sources */,
+				4634BA717BFCE522E5B42304C6A78B5D /* ParameterEncoding.swift in Sources */,
+				02DB462B121245593CE653B9B377F970 /* Protected.swift in Sources */,
+				DD58A00EACBEE274C381B491519C6B8C /* RedirectHandler.swift in Sources */,
+				E0C65E16219718869CD2AFCA2C5465CB /* Request.swift in Sources */,
+				F63BE0585331CAA3482EF736803F8243 /* RequestInterceptor.swift in Sources */,
+				1D17B83410DC98911D539F2BD5254C05 /* RequestTaskMap.swift in Sources */,
+				C7F66519CE6148F21D7DB11423F1D34D /* Response.swift in Sources */,
+				941822CDF68EB8F4D49F150457A82616 /* ResponseSerialization.swift in Sources */,
+				A4F1202CE5BBE79F3BBCAE3D2B16BC03 /* Result+Alamofire.swift in Sources */,
+				512FAFBD71830F126224C033B6C45F4E /* RetryPolicy.swift in Sources */,
+				8F9E1EEF2FE52E3231A769722D5C4148 /* ServerTrustEvaluation.swift in Sources */,
+				EC11B17DA78F7EEBEBC3EFAF68C6DF9F /* Session.swift in Sources */,
+				688337B18659C4BF722F87AFC4FEEF81 /* SessionDelegate.swift in Sources */,
+				E1769C267E82B0C24FE0FFBF949F0A6E /* StringEncoding+Alamofire.swift in Sources */,
+				5E594FA3290D3D70F500572D0AC100DB /* URLConvertible+URLRequestConvertible.swift in Sources */,
+				F5D2A31C7EB1DE010771140B6E7ABAD8 /* URLEncodedFormEncoder.swift in Sources */,
+				B89D1C69742F61878115334A1D2DFFE7 /* URLRequest+Alamofire.swift in Sources */,
+				E857ADCAD7B647883D5B2AEC3F16D1D5 /* URLSessionConfiguration+Alamofire.swift in Sources */,
+				D15FEA31AA9625BBF041FB91E48A9995 /* Validation.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6EF684FFD661D721A1C709C39EEC2CD5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F737F304515A3B45F99ED8163872549 /* Pods-UaePassDemo-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F85104C2E7EA90EB713E604348CC334E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6D4A4C66AA00F4BEAE8FD5427D3A589 /* Appearance.swift in Sources */,
+				BCCF98E12E2331859DAEA034AADE6934 /* AuthenticationChallengeHandler.swift in Sources */,
+				650792C5DA371B7EC684750FEF18E400 /* ConfigrationInstanceProtocol.swift in Sources */,
+				CDBA3E5CE20DADDDE86F5A3A2AD2595C /* HandleURLScheme.swift in Sources */,
+				50519D8928D54D564CDB87CC33210831 /* ReadJSONHelper.swift in Sources */,
+				65499920DDD31A645ECD8F0948734C45 /* ServiceErrorType.swift in Sources */,
+				9F79ADCA9CE67B01B4B0D97EDA75FFF0 /* SignatureDetails.swift in Sources */,
+				A346C90B8C6DCAF2FE0E84D6F098BCA3 /* SignatureField.swift in Sources */,
+				6D07AC9C9C907CC9D78641B75859578B /* SignatureLocation.swift in Sources */,
+				A05C596B91462543BDC7F080C5EC11DC /* SignaturePage.swift in Sources */,
+				072BA195C214D92104DFDBB3476D3030 /* SignatureRectangle.swift in Sources */,
+				9E74BD208E7BDB9F26A8DD61F7AF78E8 /* SPConfig.swift in Sources */,
+				225B38002D4E78F0384B8666319E7CEE /* UAEPassClient-dummy.m in Sources */,
+				AF70BD5D5E040ADAF9A5B6896297AAF8 /* UAEPassConfig.swift in Sources */,
+				FEF93C184297DED72213774CCA45A4C5 /* UAEPassConfigProtocol.swift in Sources */,
+				03BF65A1C41FB6386BF635BDDAA32A05 /* UAEPassConfiguration.swift in Sources */,
+				95B1AE24B88E7D5CE6FC6104DD6CCA2D /* UAEPASSNetworkRequests.swift in Sources */,
+				E28AE54C7302B852DEE821DBBEA9B2E4 /* UAEPASSRouter.swift in Sources */,
+				9CA87E04F9EDF212105E754C52E1336A /* UAEPAssSigningParameters.swift in Sources */,
+				ED6FF14898EA644F57C4E2176333D3D1 /* UAEPassSigningRequest.swift in Sources */,
+				703209FB03AB9077FEC479653BB73181 /* UAEPassToken.swift in Sources */,
+				DE5F67A6A142EA33499E8256216D897C /* UAEPassUserProfile.swift in Sources */,
+				F3BCC7C73A16A3C95335B086DC3A569E /* UAEPassWebViewController.swift in Sources */,
+				C49666CC6F3F702BEFD019740B81DE0B /* UIApplication+Extension.swift in Sources */,
+				04AD08BAA6A08F0C092C45EBE7C09F54 /* UIResponder+Extension.swift in Sources */,
+				2A22E2AF3F4274EFAF79CD58E4C1E631 /* UploadSignDocumentResponse.swift in Sources */,
+				3D8967896A18A0E86FAFEDF68240C0C8 /* URL+Extension.swift in Sources */,
+				94D1CCE92D4C5CE69F4A7CE4089E9B2A /* UserInterfaceInfo.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		16FAD52C8E382053E5B1EA77D6A31ACA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Alamofire;
+			target = EAAA1AD3A8A1B59AB91319EE40752C6D /* Alamofire */;
+			targetProxy = 45716F09C8F12D22240DD039C9962C94 /* PBXContainerItemProxy */;
+		};
+		66BEFD5687660D6C540F09595056A5DA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = UAEPassClient;
+			target = 07198D743D7772CE32EDB1B931F75123 /* UAEPassClient */;
+			targetProxy = 8F7A4BE66479D16130EA11F1C92DC43E /* PBXContainerItemProxy */;
+		};
+		90CF0BB8D90DFC02A0FDDE3C1CBBFC20 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Alamofire;
+			target = EAAA1AD3A8A1B59AB91319EE40752C6D /* Alamofire */;
+			targetProxy = 41390E7DDE159E5B6A1E6C2D8E096721 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		086B0E10B82E981AEC938C55B65DE8ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7699DD4E41D5F843C36857032A86A9D7 /* Pods-UaePassDemo.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-UaePassDemo/Pods-UaePassDemo-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-UaePassDemo/Pods-UaePassDemo.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		79FDB89F6CA57D6734D528EAF266BD7B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A4153404C4C0A47E701390CEDAB4A093 /* Alamofire.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/Alamofire/Alamofire-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/Alamofire/Alamofire-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/Alamofire/Alamofire.modulemap";
+				PRODUCT_MODULE_NAME = Alamofire;
+				PRODUCT_NAME = Alamofire;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		8DE5143C03248BB6CD542DE3963D6F3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		9738B1B450C77EA82F147D10220A0932 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DD7905D1A4BCE8CE5043DFEBF9AE0B7A /* Pods-UaePassDemo.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-UaePassDemo/Pods-UaePassDemo-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-UaePassDemo/Pods-UaePassDemo.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9904BB72A5D25B2A1D58024A8CA62424 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 076EF56AED90DA93C105DFEF35807CB4 /* UAEPassClient.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/UAEPassClient/UAEPassClient-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/UAEPassClient/UAEPassClient-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/UAEPassClient/UAEPassClient.modulemap";
+				PRODUCT_MODULE_NAME = UAEPassClient;
+				PRODUCT_NAME = UAEPassClient;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9E406C6AAF85E580207CD97B0044DEAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		DDE66E9EF2650949C1F28ED6BFEEEFED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4D3E0E1E34DD4394C6023B622C262222 /* Alamofire.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/Alamofire/Alamofire-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/Alamofire/Alamofire-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/Alamofire/Alamofire.modulemap";
+				PRODUCT_MODULE_NAME = Alamofire;
+				PRODUCT_NAME = Alamofire;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F38750C5C1714F2F1C246E37B40A03EF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6DBBD194D85102F78278CBF009032CD5 /* UAEPassClient.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/UAEPassClient/UAEPassClient-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/UAEPassClient/UAEPassClient-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/UAEPassClient/UAEPassClient.modulemap";
+				PRODUCT_MODULE_NAME = UAEPassClient;
+				PRODUCT_NAME = UAEPassClient;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0C9B8A1B3EA5F6EEE06350A3DD1D7E92 /* Build configuration list for PBXNativeTarget "Pods-UaePassDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9738B1B450C77EA82F147D10220A0932 /* Debug */,
+				086B0E10B82E981AEC938C55B65DE8ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8DE5143C03248BB6CD542DE3963D6F3A /* Debug */,
+				9E406C6AAF85E580207CD97B0044DEAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9C98220D3187BF01A20E296DC128BED4 /* Build configuration list for PBXNativeTarget "Alamofire" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDE66E9EF2650949C1F28ED6BFEEEFED /* Debug */,
+				79FDB89F6CA57D6734D528EAF266BD7B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10B574E11D997421995AA8F58C8BE15 /* Build configuration list for PBXNativeTarget "UAEPassClient" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9904BB72A5D25B2A1D58024A8CA62424 /* Debug */,
+				F38750C5C1714F2F1C246E37B40A03EF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

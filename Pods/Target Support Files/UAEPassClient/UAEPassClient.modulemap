@@ -1,0 +1,6 @@
+framework module UAEPassClient {
+  umbrella header "UAEPassClient-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,669 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "CE6AC6DD-2466-462D-AE26-00C0A01F0478"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "4C84EFF8-51BC-4637-B736-656B2E1AEB24"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LocalPods/UAEPassClient/UAEPassClient/UAEPassConfig.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "41"
+            endingLineNumber = "41"
+            landmarkName = "init(clientID:clientSecret:env:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "0C3C012F-1D7D-481F-B161-E6B8EB3FD9C0"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ViewControllers/ViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "195"
+            endingLineNumber = "195"
+            landmarkName = "getUaePassProfileForToken(token:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "0C3C012F-1D7D-481F-B161-E6B8EB3FD9C0 - ffb577072906ce8e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;UAEPassClient.UAEPassUserProfile&gt;) -&gt; () in UaePassDemo.ViewController.getUaePassProfileForToken(token: Swift.String) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/ViewControllers/ViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "142"
+                  endingLineNumber = "142"
+                  offsetFromSymbolStart = "300">
+               </Location>
+               <Location
+                  uuid = "0C3C012F-1D7D-481F-B161-E6B8EB3FD9C0 - b646d42c09658685"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (UAEPassClient.ServiceErrorType) -&gt; () in UaePassDemo.ViewController.getUaePassProfileForToken(token: Swift.String) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/ViewControllers/ViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "143"
+                  endingLineNumber = "143"
+                  offsetFromSymbolStart = "64">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "CDC965C7-B3ED-41B3-80C0-04EC9814C5BE"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LocalPods/UAEPassClient/UAEPassClient/Network Requests/UAEPASSNetworkRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "70"
+            endingLineNumber = "70"
+            landmarkName = "getUAEPassToken(code:completion:onError:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "5091CC13-3FBA-49FE-836A-150748D108A6"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LocalPods/UAEPassClient/UAEPassClient/Models/UAEPassSigningRequest.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "48"
+            endingLineNumber = "48"
+            landmarkName = "getInitialisedObject()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "23753052-C8C7-4A0C-BEB1-B6270ABF9DFE"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LocalPods/UAEPassClient/UAEPassClient/Network Requests/UAEPASSNetworkRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "47"
+            endingLineNumber = "47"
+            landmarkName = "getUAEPassToken(code:completion:onError:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "5C1F3D66-8903-46E9-B775-54B98AAFED6C"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "139"
+            endingLineNumber = "139"
+            landmarkName = "webView(_:decidePolicyFor:preferences:decisionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C8FF6600-CF7F-44A5-8222-A25702F1197B"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "120"
+            endingLineNumber = "120"
+            landmarkName = "webView(_:decidePolicyFor:preferences:decisionHandler:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "C8FF6600-CF7F-44A5-8222-A25702F1197B - d2274b497b31916b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "120"
+                  endingLineNumber = "120"
+                  offsetFromSymbolStart = "6744">
+               </Location>
+               <Location
+                  uuid = "C8FF6600-CF7F-44A5-8222-A25702F1197B - d2274b497b31916b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "120"
+                  endingLineNumber = "120"
+                  offsetFromSymbolStart = "7192">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "4415D212-D42E-49A5-973F-5951DFDFA1B6"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "129"
+            endingLineNumber = "129"
+            landmarkName = "webView(_:decidePolicyFor:preferences:decisionHandler:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "4415D212-D42E-49A5-973F-5951DFDFA1B6 - d2274b497b319e00"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "129"
+                  endingLineNumber = "129"
+                  offsetFromSymbolStart = "7700">
+               </Location>
+               <Location
+                  uuid = "4415D212-D42E-49A5-973F-5951DFDFA1B6 - d2274b497b319e00"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "129"
+                  endingLineNumber = "129"
+                  offsetFromSymbolStart = "8148">
+               </Location>
+               <Location
+                  uuid = "4415D212-D42E-49A5-973F-5951DFDFA1B6 - d2274b497b319e00"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "129"
+                  endingLineNumber = "129"
+                  offsetFromSymbolStart = "7900">
+               </Location>
+               <Location
+                  uuid = "4415D212-D42E-49A5-973F-5951DFDFA1B6 - d2274b497b319e00"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "129"
+                  endingLineNumber = "129"
+                  offsetFromSymbolStart = "8100">
+               </Location>
+               <Location
+                  uuid = "4415D212-D42E-49A5-973F-5951DFDFA1B6 - 27086232fedcf390"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Desktop/uaepassClientFV/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "129"
+                  endingLineNumber = "129"
+                  offsetFromSymbolStart = "8100">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "B1FFD9F3-AD0E-4E0E-94C9-7ACB48EA7F3B"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "123"
+            endingLineNumber = "123"
+            landmarkName = "webView(_:decidePolicyFor:preferences:decisionHandler:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "B1FFD9F3-AD0E-4E0E-94C9-7ACB48EA7F3B - d2274b497b319ece"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "123"
+                  endingLineNumber = "123"
+                  offsetFromSymbolStart = "7152">
+               </Location>
+               <Location
+                  uuid = "B1FFD9F3-AD0E-4E0E-94C9-7ACB48EA7F3B - d2274b497b319ece"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "123"
+                  endingLineNumber = "123"
+                  offsetFromSymbolStart = "7600">
+               </Location>
+               <Location
+                  uuid = "B1FFD9F3-AD0E-4E0E-94C9-7ACB48EA7F3B - d2274b497b319ece"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "123"
+                  endingLineNumber = "123"
+                  offsetFromSymbolStart = "7352">
+               </Location>
+               <Location
+                  uuid = "B1FFD9F3-AD0E-4E0E-94C9-7ACB48EA7F3B - d2274b497b319ece"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "123"
+                  endingLineNumber = "123"
+                  offsetFromSymbolStart = "7552">
+               </Location>
+               <Location
+                  uuid = "B1FFD9F3-AD0E-4E0E-94C9-7ACB48EA7F3B - 27086232fedcf25e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Desktop/uaepassClientFV/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "123"
+                  endingLineNumber = "123"
+                  offsetFromSymbolStart = "7552">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A865A66E-B703-4708-8271-E9BC37773FCF"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LocalPods/UAEPassClient/UAEPassClient/UAEPassConfiguration.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "100"
+            endingLineNumber = "100"
+            landmarkName = "getServiceUrlForType(serviceType:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "AF25417E-6D27-4A14-96C4-012409C0F1BA"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ViewControllers/ViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "128"
+            endingLineNumber = "128"
+            landmarkName = "login(isFaceAuth:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "AF25417E-6D27-4A14-96C4-012409C0F1BA - faf28e5f3132cca5"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UaePassDemo.ViewController.login() -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/ViewControllers/ViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "104"
+                  endingLineNumber = "104"
+                  offsetFromSymbolStart = "984">
+               </Location>
+               <Location
+                  uuid = "AF25417E-6D27-4A14-96C4-012409C0F1BA - 614a542f1b6a6dc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (Swift.Optional&lt;Swift.String&gt;) -&gt; () in UaePassDemo.ViewController.login() -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/ViewControllers/ViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "105"
+                  endingLineNumber = "105"
+                  offsetFromSymbolStart = "52">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "507C91B6-E5DE-4447-B68E-113C087CE946"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ViewControllers/ViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "131"
+            endingLineNumber = "131"
+            landmarkName = "login(isFaceAuth:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8537EA88-9738-4255-93F5-55D13E1B5380"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ViewControllers/ViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "121"
+            endingLineNumber = "121"
+            landmarkName = "login(isFaceAuth:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "02B8C391-2443-402F-988B-E45FE3D0DA62"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ViewControllers/ViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "196"
+            endingLineNumber = "196"
+            landmarkName = "getUaePassProfileForToken(token:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "02B8C391-2443-402F-988B-E45FE3D0DA62 - ffb577072906c0f9"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;UAEPassClient.UAEPassUserProfile&gt;) -&gt; () in UaePassDemo.ViewController.getUaePassProfileForToken(token: Swift.String) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/ViewControllers/ViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "155"
+                  endingLineNumber = "155"
+                  offsetFromSymbolStart = "300">
+               </Location>
+               <Location
+                  uuid = "02B8C391-2443-402F-988B-E45FE3D0DA62 - b646d42c09658930"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (UAEPassClient.ServiceErrorType) -&gt; () in UaePassDemo.ViewController.getUaePassProfileForToken(token: Swift.String) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/ViewControllers/ViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "156"
+                  endingLineNumber = "156"
+                  offsetFromSymbolStart = "64">
+               </Location>
+               <Location
+                  uuid = "02B8C391-2443-402F-988B-E45FE3D0DA62 - b646d42c09658be3"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (UAEPassClient.ServiceErrorType) -&gt; () in UaePassDemo.ViewController.getUaePassProfileForToken(token: Swift.String) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/ViewControllers/ViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "169"
+                  endingLineNumber = "169"
+                  offsetFromSymbolStart = "64">
+               </Location>
+               <Location
+                  uuid = "02B8C391-2443-402F-988B-E45FE3D0DA62 - b646d42c09658a58"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (UAEPassClient.ServiceErrorType) -&gt; () in UaePassDemo.ViewController.getUaePassProfileForToken(token: Swift.String) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/ViewControllers/ViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "180"
+                  endingLineNumber = "180"
+                  offsetFromSymbolStart = "64">
+               </Location>
+               <Location
+                  uuid = "02B8C391-2443-402F-988B-E45FE3D0DA62 - b646d42c09658d50"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (UAEPassClient.ServiceErrorType) -&gt; () in UaePassDemo.ViewController.getUaePassProfileForToken(token: Swift.String) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/ViewControllers/ViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "188"
+                  endingLineNumber = "188"
+                  offsetFromSymbolStart = "64">
+               </Location>
+               <Location
+                  uuid = "02B8C391-2443-402F-988B-E45FE3D0DA62 - b646d42c0965b19f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (UAEPassClient.ServiceErrorType) -&gt; () in UaePassDemo.ViewController.getUaePassProfileForToken(token: Swift.String) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/ViewControllers/ViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "213"
+                  endingLineNumber = "213"
+                  offsetFromSymbolStart = "64">
+               </Location>
+               <Location
+                  uuid = "02B8C391-2443-402F-988B-E45FE3D0DA62 - dade9e7789e6c187"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (UAEPassClient.ServiceErrorType) -&gt; () in UaePassDemo.ViewController.getUaePassProfileForToken(token: Swift.String) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Desktop/uaepassClientFV/uae-pass-framework/ViewControllers/ViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "196"
+                  endingLineNumber = "196"
+                  offsetFromSymbolStart = "64">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "DFC4EFE7-0F2D-4C85-9130-29A661EE0088"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "114"
+            endingLineNumber = "114"
+            landmarkName = "webView(_:decidePolicyFor:preferences:decisionHandler:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "DFC4EFE7-0F2D-4C85-9130-29A661EE0088 - d2274b497b319031"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "114"
+                  endingLineNumber = "114"
+                  offsetFromSymbolStart = "6060">
+               </Location>
+               <Location
+                  uuid = "DFC4EFE7-0F2D-4C85-9130-29A661EE0088 - d2274b497b319031"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UAEPassClient.UAEPassWebViewController.webView(_: __C.WKWebView, decidePolicyFor: __C.WKNavigationAction, preferences: __C.WKWebpagePreferences, decisionHandler: (__C.WKNavigationActionPolicy, __C.WKWebpagePreferences) -&gt; ()) -&gt; ()"
+                  moduleName = "UaePassDemo"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dsg300/Documents/repos/uaepassClient/uae-pass-framework/LocalPods/UAEPassClient/UAEPassClient/ViewControllers/UAEPassWebViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "114"
+                  endingLineNumber = "114"
+                  offsetFromSymbolStart = "6508">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9FCFACB7-E5AC-4663-A172-734B98C464FF"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "LocalPods/UAEPassClient/UAEPassClient/Models/UAEPassUserProfile.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "73"
+            endingLineNumber = "73"
+            landmarkName = "init(from:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "726DCF87-5BA8-4C12-A0C4-4D4C5954A9F4"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ViewControllers/ViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "191"
+            endingLineNumber = "191"
+            landmarkName = "getUaePassProfileForToken(token:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

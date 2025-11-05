@@ -1,0 +1,24 @@
+PODS:
+  - Alamofire (5.4.4)
+  - UAEPassClient (1.5):
+    - Alamofire (= 5.4.4)
+
+DEPENDENCIES:
+  - Alamofire (~> 5.4.4)
+  - UAEPassClient (from `LocalPods/UAEPassClient`)
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+
+EXTERNAL SOURCES:
+  UAEPassClient:
+    :path: LocalPods/UAEPassClient
+
+SPEC CHECKSUMS:
+  Alamofire: f3b09a368f1582ab751b3fff5460276e0d2cf5c9
+  UAEPassClient: 41ca63e22d23abbf8a1d033080a55fe1dd9af41f
+
+PODFILE CHECKSUM: 38d5d6afbb86c7a111f892ec650003f0f51180af
+
+COCOAPODS: 1.12.1
